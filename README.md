@@ -6,9 +6,7 @@ shot for every social aspect ratio, and batch-export videos in multiple formats 
 once.
 
 # Requirements
-- macOS 11 (Big Sur) or later
-- Apple Silicon (arm64)
-- FFmpeg installed (can be installed via homebrew like this: brew install ffmpeg)
-- ~600 MB free disk — the .app is ~545 MB, plus space for exports.
-- Display ≥ 1280×800
-- RAM: 8 GB comfortably
+- macOS 11 (Big Sur) or newer
+- Apple Silicon Mac (M1 or later) — builds are arm64-only right now
+- ~650 MB free disk for the app, plus room for exports
+- A display of at least 1280×800
